@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<!-- saved from url=(0040)https://copiacatalmayorista.netlify.app/ -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://vinosdistintos.netlify.app/">
+    <meta name="description" content="Catálogo mayorista de vinos seleccionados de San Juan y Mendoza. Venta de vinos por caja y botella. Ofertas, combos, precios actualizados y envío a todo el país. Vinos exclusivos para revendedores y vinotecas.">
+    <meta name="keywords" content="vinos mayorista, catálogo de vinos, vinos San Juan, vinos Mendoza, comprar vino por caja, venta de vinos, vinos exclusivos, precios de vinos, vinos para revender, vinotecas, combos de vino, ofertas de vino, vinos argentinos">
+    <meta property="og:title" content="Catálogo Mayorista de Vinos | San Juan y Mendoza">
+    <meta property="og:description" content="Venta mayorista de vinos seleccionados de San Juan y Mendoza. Precios, combos y ofertas para vinotecas y revendedores.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vinosdistintos.netlify.app/">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:image" content="https://i.imgur.com/3YXDg9f.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Catálogo Mayorista de Vinos | San Juan y Mendoza">
+    <meta name="twitter:description" content="Venta mayorista de vinos seleccionados de San Juan y Mendoza. Precios, combos y ofertas para vinotecas y revendedores.">
+    <meta name="twitter:image" content="https://i.imgur.com/3YXDg9f.jpeg">
+    <title>Catálogo Mayorista de Vinos | San Juan y Mendoza | Precios y Ofertas</title>
+    <meta name="robots" content="index, follow">
+    <link rel="author" href="https://vinosdistintos.netlify.app/">
+    <meta name="google-site-verification" content="TU_CODIGO_DE_VERIFICACION_AQUI">
+    <!-- Carga de Tailwind CSS para estilos modernos y responsivos -->
+    <script src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/saved_resource"></script>
+    <!-- Carga de las fuentes Montserrat y Lato de Google Fonts -->
+    <link href="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/css2" rel="stylesheet">
+    <!-- Carga de Font Awesome para iconos -->
+    <link rel="stylesheet" href="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/all.min.css">
+    <style>
+        body {
+            font-family: 'Lato', sans-serif; /* Fuente para el cuerpo de texto */
+            background-color: #f8f8f8;
+            color: #333;
+        }
+        h1, h2, h3 {
+            font-family: 'Montserrat', sans-serif; /* Fuente para los encabezados */
+        }
+        .wine-card {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; /* Distribuye el espacio para alinear el contenido */
+            padding: 1.5rem; /* p-6 */
+            border-radius: 0.5rem; /* rounded-lg */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+        }
+        .wine-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .section-title {
+            border-bottom: 3px solid var(--main-custom-color); /* Color personalizado para el subrayado */
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .btn-whatsapp {
+            background-color: #25d366; /* Color de WhatsApp */
+            color: white;
+            transition: background-color 0.2s;
+        }
+        .btn-whatsapp:hover {
+            background-color: #1da851;
+        }
+        /* Contenedor de la descripción con altura flexible */
+        .description-content {
+            /* Eliminamos min-height para que el contenido dicte la altura */
+            text-align: left; /* Alinea el texto de la descripción a la izquierda */
+            width: 100%; /* Asegura que ocupe todo el ancho disponible */
+            /* flex-grow: 1; Eliminado ya que details/summary maneja el espacio */
+        }
+        /* Contenedor de la imagen con altura y ancho responsivo para todos los vinos */
+        .image-container {
+            width: 100%; /* Ocupa todo el ancho disponible en la columna */
+            height: 12rem; /* Altura base para móviles, ajustada para ser más compacta */
+            max-height: 20rem; /* Altura máxima para evitar tarjetas muy largas en desktop */
+            overflow: hidden;
+            border-radius: 0.5rem; /* rounded-lg */
+            margin-bottom: 1rem; /* mb-4 */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+            display: flex; /* Usamos flexbox para centrar la imagen */
+            justify-content: center;
+            align-items: center;
+        }
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain; /* Ajusta la imagen para que quepa completamente, mostrando toda la botella */
+            /* Se añade un fondo blanco para las imágenes con object-fit: contain para evitar transparencia */
+            background-color: white;
+        }
+
+        /* Estilos específicos para las imágenes con object-fit: cover */
+        .image-container img.img-cover {
+            object-fit: cover; /* Estas imágenes llenarán el contenedor, recortando los lados si es necesario */
+        }
+
+        /* Ajustes responsivos para el contenedor de imágenes en pantallas más grandes */
+        @media (min-width: 640px) { /* sm breakpoint */
+            .image-container {
+                height: 16rem; /* Mayor altura para pantallas sm y superiores */
+            }
+        }
+        @media (min-width: 1024px) { /* lg breakpoint */
+            .image-container {
+                height: 18rem; /* Mayor altura para pantallas lg y superiores */
+            }
+        }
+
+        /* Variables CSS para el nuevo color personalizado */
+        :root {
+            --main-custom-color: #9C136E; /* Color principal personalizado */
+            --darker-custom-color: #7B0F58; /* Un tono ligeramente más oscuro para hover */
+        }
+
+        /* Estilos para el menú de navegación */
+        .navbar {
+            background-color: var(--main-custom-color); /* Color personalizado para la barra de navegación */
+            padding: 0.5rem 0; /* Padding más compacto para el menú */
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .navbar-link {
+            color: white;
+            padding: 0.3rem 0.6rem; /* Padding aún más compacto para los enlaces del menú */
+            border-radius: 0.25rem;
+            transition: background-color 0.2s ease-in-out;
+            font-weight: 700;
+            white-space: nowrap; /* Evita que el texto se divida en varias líneas */
+        }
+        .navbar-link:hover {
+            background-color: var(--darker-custom-color); /* Un tono más oscuro al pasar el ratón */
+        }
+        @media (min-width: 640px) { /* sm breakpoint */
+            .navbar-link {
+                font-size: 0.875rem; /* text-sm para pantallas sm y superiores (14px) */
+                padding: 0.4rem 0.8rem;
+            }
+        }
+        @media (min-width: 1024px) { /* lg breakpoint */
+            .navbar-link {
+                font-size: 1rem; /* text-base para pantallas lg y superiores (16px) */
+                padding: 0.5rem 1rem;
+            }
+        }
+
+        /* Estilos para el fondo del encabezado */
+        .header-background {
+            background-image: url('https://i.imgur.com/zxVO8YF.jpeg'); /* Nueva imagen de fondo del encabezado */
+            background-size: cover; /* La imagen cubre todo el espacio, recortándose si es necesario */
+            background-repeat: no-repeat; /* Evita que la imagen se repita */
+            background-position: center bottom; /* Centra la imagen y la alinea a la parte inferior para mostrar a los personajes */
+            position: relative;
+            color: white; /* Color de texto para el encabezado */
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* Sombra para el texto para mejorar legibilidad */
+            
+            /* Flexbox para centrar el contenido verticalmente */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            /* Altura mínima para el header */
+            min-height: 150px; /* Mobile */
+        }
+
+        /* Ajustes responsivos para la altura del encabezado en diferentes tamaños de pantalla */
+        @media (min-width: 640px) { /* sm breakpoint */
+            .header-background {
+                min-height: 250px; /* Tablets */
+            }
+        }
+        @media (min-width: 1024px) { /* lg breakpoint */
+            .header-background {
+                min-height: 700px; /* Desktop */
+            }
+        }
+
+        .header-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* Opacidad reducida para mejorar la iluminación de la imagen */
+            background-color: rgba(0, 0, 0, 0.1); /* Capa semi-transparente más clara */
+            z-index: 1; /* Asegura que el overlay esté por debajo del contenido */
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2; /* Asegura que el contenido esté por encima del overlay */
+        }
+
+        /* Color para la palabra "TINTO" y otros elementos */
+        .text-main-color {
+            color: var(--main-custom-color);
+        }
+        .text-main-color-highlight {
+            color: #AAAAAA; /* Color gris más oscuro para resaltar TINTO */
+            /* Ajuste del text-shadow para un glow más notorio y en blanco */
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.9), 0 0 30px rgba(255, 255, 255, 0.7); /* Más acentuado */
+        }
+
+        /* Estilo para los varietales */
+        .text-varietal {
+            font-weight: normal; /* No bold */
+            color: rgba(156, 19, 110, 0.7); /* Mismo color principal con opacidad reducida */
+            font-size: 0.8em; /* Ligeramente más pequeño que el nombre del vino, ajustado para caber en una línea */
+        }
+
+        /* Estilos para el summary (VER FICHA) */
+        details summary {
+            cursor: pointer;
+            color: #007bff; /* Color de enlace azul */
+            text-decoration: underline;
+            font-size: 0.875rem; /* text-sm */
+            margin-top: 0.5rem; /* mt-2 */
+            margin-bottom: 0.5rem; /* mb-2 */
+            display: block; /* Para que ocupe su propia línea */
+        }
+        details summary:hover {
+            color: #0056b3; /* Color de enlace azul más oscuro al pasar el ratón */
+        }
+        /* Eliminar el marcador de flecha predeterminado del summary */
+        details summary::-webkit-details-marker {
+            display: none;
+        }
+        details summary::marker {
+            display: none;
+        }
+        /* Añadir un icono de flecha personalizado con Font Awesome */
+        details summary:before {
+            font-family: "Font Awesome 5 Free";
+            font-weight: 900;
+            content: "\f0d7"; /* Código de Font Awesome para fa-caret-down */
+            margin-right: 0.5rem;
+            transition: transform 0.2s ease-in-out;
+            display: inline-block;
+        }
+        details[open] summary:before {
+            content: "\f0d8"; /* Código de Font Awesome para fa-caret-up */
+            transform: rotate(180deg);
+        }
+
+
+        /* Ajustes específicos para tipografías y botón en móvil */
+        @media (max-width: 639px) { /* Solo para pantallas extra pequeñas (celulares) */
+            .header-content h1 {
+                font-size: 1.25rem; /* Se mantiene el tamaño anterior del título */
+                line-height: 1.2; /* Ajusta la altura de línea */
+            }
+            /* Achica considerablemente los textos de secciones */
+            h2.section-title {
+                font-size: 1rem; /* text-base, mucho más pequeño que text-lg */
+            }
+            /* Achica los nombres de los vinos */
+            .wine-card h3 {
+                font-size: 1.125rem; /* Reducido para móviles */
+                margin-bottom: 0.25rem; /* mb-1, reducido para menos espacio con el precio */
+                line-height: 1.1; /* Interlineado menor entre las líneas del nombre/varietal */
+            }
+            /* Achica los nombres de los mixes (h3 dentro de #combined-boxes) */
+            #combined-boxes .wine-card h3 {
+                font-size: 0.9rem; /* Reducido para que quepan en una línea o separen bien */
+            }
+            /* Ajuste de tamaño de fuente para los enlaces del menú en móvil */
+            .navbar-link {
+                font-size: 0.55rem; /* Ajustado para asegurar que todos los ítems quepan en una línea */
+                padding: 0.3rem 0.3rem; /* Ajuste de padding para mayor compactación */
+            }
+            /* Achica un poco los precios unitarios */
+            .wine-card .text-lg { /* Seleccionando específicamente el precio */
+                font-size: 1rem; /* text-base, más pequeño que text-xl */
+                margin-bottom: 0.25rem; /* mb-1, reducido para menos espacio con el precio por caja */
+            }
+            .wine-card p.text-sm.text-gray-600 { /* Targeting the box price paragraph */
+                margin-top: 0.25rem; /* Pequeño margen superior para separar del precio unitario */
+            }
+            /* Ajuste para que "¡consultanos!" sea más pequeño y quepa en una línea */
+            #volume-discount ul li strong {
+                font-size: 0.9em; /* Ligeramente más pequeño para que quepa */
+            }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.fixed{position:fixed}.bottom-4{bottom:1rem}.right-4{right:1rem}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.mt-2{margin-top:0.5rem}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.max-w-md{max-width:28rem}.list-inside{list-style-position:inside}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-wrap{flex-wrap:wrap}.justify-center{justify-content:center}.gap-6{gap:1.5rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.rounded-lg{border-radius:0.5rem}.rounded-full{border-radius:9999px}.rounded{border-radius:0.25rem}.border-t{border-top-width:1px}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.bg-green-500{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-2{padding:0.5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.pt-0{padding-top:0px}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:bg-green-600:hover{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.hover\:bg-green-700:hover{--tw-bg-opacity:1;background-color:rgb(21 128 61 / var(--tw-bg-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}@media (min-width: 640px){.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:p-8{padding:2rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@context":"https://schema.org","@type":"Product","name":"Elcha malbec","image":"https://i.imgur.com/4f5soTX.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#elcha-malbec","offers":{"@type":"Offer","price":"5400","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":2,"item":{"@context":"https://schema.org","@type":"Product","name":"Las Invernadas malbec","image":"https://i.imgur.com/PcH63dK.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#las-invernadas-malbec","offers":{"@type":"Offer","price":"6500","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":3,"item":{"@context":"https://schema.org","@type":"Product","name":"Elephant Guntinto de garage","image":"https://i.imgur.com/y1Zsx4l.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#elephant-guntinto-de-garage","offers":{"@type":"Offer","price":"6750","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":4,"item":{"@context":"https://schema.org","@type":"Product","name":"Chateau Conte Grand malbec","image":"https://i.imgur.com/uq0O7nM.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#chateau-conte-grand-malbec","offers":{"@type":"Offer","price":"8000","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":5,"item":{"@context":"https://schema.org","@type":"Product","name":"Elefante in the Room malbec","image":"https://i.imgur.com/ugVKBXt.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#elefante-in-the-room-malbec","offers":{"@type":"Offer","price":"8700","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":6,"item":{"@context":"https://schema.org","@type":"Product","name":"Elefante in the Room cabernet","image":"https://i.imgur.com/83DKGZF.png","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#elefante-in-the-room-cabernet","offers":{"@type":"Offer","price":"8700","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":7,"item":{"@context":"https://schema.org","@type":"Product","name":"Somewhere Else malbec","image":"https://i.imgur.com/MXcCDF7.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#somewhere-else-malbec","offers":{"@type":"Offer","price":"9000","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":8,"item":{"@context":"https://schema.org","@type":"Product","name":"Somewhere Else cabernet franc","image":"https://i.imgur.com/dK45N3s.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#somewhere-else-cabernet-franc","offers":{"@type":"Offer","price":"9000","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":9,"item":{"@context":"https://schema.org","@type":"Product","name":"Somewhere Elsepetit verdot","image":"https://i.imgur.com/te7Jk79.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#somewhere-elsepetit-verdot","offers":{"@type":"Offer","price":"9000","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":10,"item":{"@context":"https://schema.org","@type":"Product","name":"Roble Negro malbec","image":"https://i.imgur.com/bLdcKx1.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#roble-negro-malbec","offers":{"@type":"Offer","price":"9200","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":11,"item":{"@context":"https://schema.org","@type":"Product","name":"Casimiro malbec","image":"https://i.imgur.com/zYswVfx.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#casimiro-malbec","offers":{"@type":"Offer","price":"9300","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":12,"item":{"@context":"https://schema.org","@type":"Product","name":"Xumek malbec","image":"https://i.imgur.com/wh5ZlQx.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#xumek-malbec","offers":{"@type":"Offer","price":"10100","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":13,"item":{"@context":"https://schema.org","@type":"Product","name":"Xumek syrah","image":"https://i.imgur.com/qapXxN2.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#xumek-syrah","offers":{"@type":"Offer","price":"10100","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":14,"item":{"@context":"https://schema.org","@type":"Product","name":"Los Durmientes cabernet","image":"https://i.imgur.com/3YXDg9f.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#los-durmientes-cabernet","offers":{"@type":"Offer","price":"3500","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":15,"item":{"@context":"https://schema.org","@type":"Product","name":"Abel Furlán malbec","image":"https://i.imgur.com/s4CR8wt.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#abel-furl-n-malbec","offers":{"@type":"Offer","price":"5900","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":16,"item":{"@context":"https://schema.org","@type":"Product","name":"Vástago de Gea malbec","image":"https://i.imgur.com/wcq3VUa.png","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#v-stago-de-gea-malbec","offers":{"@type":"Offer","price":"6400","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":17,"item":{"@context":"https://schema.org","@type":"Product","name":"Le Mal du Bec malbec","image":"https://i.imgur.com/4ybdgsG.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#le-mal-du-bec-malbec","offers":{"@type":"Offer","price":"6600","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":18,"item":{"@context":"https://schema.org","@type":"Product","name":"Chac Chac malbec","image":"https://i.imgur.com/rMUhnzC.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#chac-chac-malbec","offers":{"@type":"Offer","price":"7800","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":19,"item":{"@context":"https://schema.org","@type":"Product","name":"Doña Paula Unique malbec","image":"https://i.imgur.com/De5dWLe.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#do-a-paula-unique-malbec","offers":{"@type":"Offer","price":"7500","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":20,"item":{"@context":"https://schema.org","@type":"Product","name":"Fin del Mundo Orgánico malbec","image":"https://i.imgur.com/SQqDrsy.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#fin-del-mundo-org-nico-malbec","offers":{"@type":"Offer","price":"8000","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":21,"item":{"@context":"https://schema.org","@type":"Product","name":"Riglos cabernet franc","image":"https://i.imgur.com/Ld58Wz6.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#riglos-cabernet-franc","offers":{"@type":"Offer","price":"9500","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":22,"item":{"@context":"https://schema.org","@type":"Product","name":"Gaia malbec 2021","image":"https://i.imgur.com/tRfsCQ9.png","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#gaia-malbec-2021","offers":{"@type":"Offer","price":"16000","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":23,"item":{"@context":"https://schema.org","@type":"Product","name":"Petite Fleur malbec","image":"https://i.imgur.com/WSyNCsm.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#petite-fleur-malbec","offers":{"@type":"Offer","price":"17500","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":24,"item":{"@context":"https://schema.org","@type":"Product","name":"El Enemigo malbec","image":"https://i.imgur.com/h9SCkqi.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#el-enemigo-malbec","offers":{"@type":"Offer","price":"18500","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}},{"@type":"ListItem","position":25,"item":{"@context":"https://schema.org","@type":"Product","name":"El Enemigocabernet franc","image":"https://i.imgur.com/6aVrFji.jpeg","brand":{"@type":"Brand","name":"Vinos Distintos"},"category":"Wine","url":"https://copiacatalmayorista.netlify.app/#el-enemigocabernet-franc","offers":{"@type":"Offer","price":"18500","priceCurrency":"ARS","availability":"https://schema.org/InStock"}}}]}</script></head>
+<body class="p-4 sm:p-8">
+
+    <!-- Encabezado del Catálogo con Fondo -->
+    <header class="text-center mb-4 header-background">
+        <div class="header-overlay"></div>
+        <div class="header-content">
+            <!-- La frase "VENDÉ ALGO DISTINTO" con "TINTO" resaltado -->
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-2">VENDÉ ALGO DIS<span class="text-main-color-highlight">TINTO</span></h1>
+        </div>
+    </header>
+
+    <!-- Barra de Navegación -->
+    <nav class="navbar mb-6">
+        <div class="container mx-auto flex flex-wrap justify-center space-x-2">
+            <!-- Textos de los enlaces del menú actualizados -->
+            <a href="https://copiacatalmayorista.netlify.app/#san-juan-wines" class="navbar-link">SAN JUAN</a>
+            <a href="https://copiacatalmayorista.netlify.app/#mendoza-wines" class="navbar-link">MENDOZA</a>
+            <a href="https://copiacatalmayorista.netlify.app/#combined-boxes" class="navbar-link">COMBOS</a>
+            <a href="https://copiacatalmayorista.netlify.app/#volume-discount" class="navbar-link">DESCUENTOS</a>
+        </div>
+    </nav>
+
+    <!-- Sección de Vinos San Juan -->
+    <section id="san-juan-wines" class="mb-12 pt-0">
+        <h2 class="text-3xl sm:text-4xl font-bold section-title text-main-color mb-6">EXCLUSIVOS SAN JUAN</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            
+
+                       <!-- Vino: Elcha Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/4f5soTX.jpeg" alt="Vino Elcha Malbec San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Elcha<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $5.400</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $32.400</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $7.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> San Juan de la Frontera.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> "La Quimera", Menin Family, Tulum Valley, San Juan, Argentina (700 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Fermentación clásica en acero inoxidable (20-25 ºC), larga maceración con orujos, fermentación maloláctica natural. Estabilización en frío y ligera filtración.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Ricardo Roman.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Rojo profundo con matices negros. Gran expresión aromática con notas a avellanas y nueces. Suave y balanceado al paladar, con taninos placenteros y largo final.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/elcha-malbec/w/3905779?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Elcha%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=elcha-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+            
+            <!-- Vino: Las Invernadas Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/PcH63dK.jpeg" alt="Vino Las Invernadas Malbec San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Las Invernadas<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $6.500</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $39.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $8.300</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> San Juan de la Frontera.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> "La Quimera", Menin Family, Tulum Valley, San Juan, Argentina (700 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Fermentación clásica en acero inoxidable (20-25 ºC), larga maceración con orujos, fermentación maloláctica natural. Estabilización en frío y ligera filtración.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Ricardo Roman.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Color intenso, matices azulados y violáceos. Aromas a ciruela, cereza, chocolate. Boca suave e infinita, redondo, afrutado e intenso con taninos suaves.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/las-invernadas-malbec/w/1768932?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Las%20Invernadas%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=las-invernadas-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Elephant Gun tinto de garage -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/y1Zsx4l.jpeg" alt="Vino Elephant Gun tinto de garage San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Elephant Gun<br><span class="text-varietal">tinto de garage</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $6.750</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $40.500</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $8.700</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Elefante Wines.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Valle de Pedernal, San Juan (1400 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Composición del varietal:</span> Malbec 95% | Bonarda 4% | Criolla Chica 1%.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> 5 meses en tanques de acero inoxidable.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogos:</span> Fell Azcona y Juli Rauek.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> De color rojo rubí intenso y brillante. Aromas a frutas frescas, ciruelas, higos y frutos rojos: un fresco muy característico de la zona. En boca es ligero, refrescante, con una astringencia suave y un final redondo.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/elephant-gun-malbec-de-garage/w/6714812?srsltid=AfmBOop7LeV16xM1110kdSgxMQL9F3vEeMN6vTahVpQPJFyKhM8_3Qo0#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Elephant%20Guntinto%20de%20garage%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=elephant-guntinto-de-garage" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Nuevo Vino: Chateau Conte Grand Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/uq0O7nM.jpeg" alt="Vino Chateau Conte Grand Malbec San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Chateau Conte Grand<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $8.000</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $48.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $10.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Chateau Conte-Grand.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Valle Medio, San Juan (800 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Se elabora con uvas seleccionadas de viñedos de altura. La fermentación se realiza en tanques de acero inoxidable a temperaturas controladas, seguido de una maceración prolongada para extraer la máxima expresión del varietal.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> En barricas de roble francés durante 12 meses, lo que le aporta complejidad y elegancia.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Sergio Yanardi.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> De color profundo, con matices violáceos que revelan su juventud. Con aromas intensos de frutos rojos, especias y un sutil toque de vainilla. En boca se presenta con taninos sedosos y un final persistente, ideal para acompañar carnes asadas o quesos curados.</p>
+                    </div>
+                </details>
+                <a href="https://copiacatalmayorista.netlify.app/#" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Chateau%20Conte%20Grand%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=chateau-conte-grand-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Elefante in the Room Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/ugVKBXt.jpeg" alt="Vino Elefante in the Room Malbec San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Elefante in the Room<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $8.700</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $52.200</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $11.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Elefante Wines.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Ubicación:</span> Valle de Pedernal, San Juan (1450 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> recolectado a finales de marzo, despalillado y macerado en frío, fermenta 20 días en tanques de acero inoxidable.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> Se trasega a barricas de roble francés usadas, donde permanece durante 12 meses. Se embotella sin filtrar para preservar aromas y sabores.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Felipe Azcona y Juliana Rauek.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Es un vino con un excelente color, profundo y oscuro. En nariz se presenta con aromas a frutillas, moras, café, moka, regaliz y notas balsámicas. En boca se lo percibe con buena acidez y volumen, potente, pero con taninos equilibrados y retrogusto prolongado.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/el-elefante-malbec-de-garage/w/5926631?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Elefante%20in%20the%20Room%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=elefante-in-the-room-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Elefante in the Room Cabernet -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/83DKGZF.png" alt="Vino Elefante in the Room Cabernet San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Elefante in the Room<span class="text-varietal"> cabernet</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $8.700</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $52.200</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $11.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Elefante Wines.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Ubicación:</span> Valle de Pedernal, San Juan (1450 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Elaborado artesanalmente y macerado durante 5 días a 5 °C, para fermentar en tanques de acero inoxidable durante 20 días entre 24 y 28 °C.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> Se trasega a barricas de roble francés usadas, donde permanece durante 12 meses. Se embotella sin filtrar para preservar aromas y sabores.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Felipe Azcona y Juliana Rauek.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> De color rojo con notas violetas. En nariz se presenta intenso con aromas varietales como pimiento morrón, especias, frutos negros y rojos; también hay aromas de crianza como humo y tabaco. En boca se lo percibe con muy buena acidez y volumen, con taninos firmes y final prolongado.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/el-elefante-cabernet-sauvignon-de-garage/w/9001428?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Elefante%20in%20the%20Room%20cabernet%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=elefante-in-the-room-cabernet" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Somewhere Else Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/MXcCDF7.jpeg" alt="Vino Somewhere Else San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Somewhere Else<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $9.000</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $54.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $12.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> San Juan de la Frontera.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> "La Quimera", Menin Family, Tulum Valley, San Juan, Argentina (700 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Uvas despalilladas y estrujadas suavemente, fermentación en acero inoxidable a 25°C. Larga maceración antes de la fermentación maloláctica natural. Estabilización en frío y ligera filtración.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> En roble durante 8 meses. Estabilización en frío y ligera filtración.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Ricardo Román.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Color rubí profundo. Aromas intensos de frutos rojos maduros, con capas de especias y sutil vainilla. Taninos finos que confieren elegancia y autenticidad a su firme estructura.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/somewhere-else-malbec/w/6786139?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Somewhere%20Else%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=somewhere-else-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Nuevo Vino: Somewhere Else Cabernet Franc -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/dK45N3s.jpeg" alt="Vino Somewhere Else Cabernet Franc San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Somewhere Else<span class="text-varietal"> cabernet franc</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $9.000</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $54.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $12.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> San Juan de la Frontera.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> "La Quimera", Menin Family, Tulum Valley, San Juan (700 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Las uvas se despalillan y estrujan suavemente, y se introducen en depósitos de acero inoxidable. La fermentación se produce aproximadamente a 25 °C. Larga maceración antes de la fermentación maloláctica natural.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> En roble durante 8 meses.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Ricardo Román.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Se caracteriza por su color rojo rubí y notas de clavo, pimiento, especias y frutos rojos en nariz. Este vino destaca por su persistencia y sedosidad en boca, con taninos dulces y un final redondo.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/somewhere-else-cabernet-franc/w/7305318?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Somewhere%20Else%20cabernet%20franc%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=somewhere-else-cabernet-franc" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Nuevo Vino: Somewhere Else Petit Verdot -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/te7Jk79.jpeg" alt="Vino Somewhere Else Petit Verdot San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Somewhere Else<br><span class="text-varietal">petit verdot</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $9.000</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $54.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $12.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> San Juan de la Frontera.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> "La Quimera", Menin Family, Tulum Valley, San Juan, Argentina (700 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Las uvas se despalillan y estrujan suavemente, y se introducen en depósitos de acero inoxidable. La fermentación se produce aproximadamente a 25 °C. Larga maceración antes de la fermentación maloláctica natural. Estabilización en frío y ligera filtración.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> En roble durante 8 meses. Estabilización en frío y ligera filtración.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Ricardo Román.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> De color magenta intenso y oscuro. El aroma es una combinación entre ciruelas, moras, vainilla y café mocha. Frutado en boca y complejo junto con taninos suaves y balanceados.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/somewhere-else-petit-verdot/w/7562181?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Somewhere%20Elsepetit%20verdot%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=somewhere-elsepetit-verdot" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Nuevo Vino: Roble Negro Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/bLdcKx1.jpeg" alt="Vino Roble Negro Malbec San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Roble Negro<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $9.200</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $55.200</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $12.500</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Ripalta Nesmen.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Valle de Zonda, San Juan.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> elaborado bajo técnicas avanzadas para resaltar las cualidades del varietal. La fermentación se realiza en acero inoxidable, preservando la frescura de la fruta.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> sin crianza en madera, lo que potencia su perfil frutal y vibrante.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Juan Pablo Ripalta.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> De color rojo intenso con matices violáceos. Con aromas frescos de frutas rojas, como ciruelas y frambuesas, acompañados de notas florales. En boca, entrada suave con una buena estructura, culminando en un final persistente que refleja su carácter joven y afrutado.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/roble-negro-reserva-malbec/w/5485457#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Roble%20Negro%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=roble-negro-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Casimiro Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/zYswVfx.jpeg" alt="Vino Casimiro Malbec San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Casimiro<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $9.300</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $55.800</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $13.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> La Cambacha.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Valle de Calingasta, San Juan (1400 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Fermentado a temperaturas bajas en acero inoxidable, embotellado en agosto sin paso por madera.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Emiliano Lorenzo.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Destellos violáceos, muy vivaz, joven, profundo y brillante. Elevada intensidad aromática, con notas especiadas como ciruelas, frutillas, fresas y vainilla. Fresco y complejo en boca, buena estructura y taninos dulces y armónicos. Amable y fácil de beber.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/casimiro-san-juan-reserva-malbec/w/6867109#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Casimiro%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=casimiro-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Xumek Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/wh5ZlQx.jpeg" alt="Vino Xumek Malbec San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Xumek<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $10.100</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $60.600</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $14.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Xumek.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Valle de la Ciénaga, San Juan (1450 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración (Malbec):</span> Cosecha manual, combinación de uvas de distintos sectores de Zonda. Maceración pre-fermentativa de 72 horas, fermenta en tanques de acero inoxidable sin crianza en madera.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Daniel Ekkert.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Rojo violáceo intenso, aromas a ciruela negra, toques florales de violetas y nota de jarilla. Entrada amable, sabores a moras y tabaco, excelente frescura y delicado final mineral.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/xumek-malbec/w/6779476?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Xumek%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=xumek-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Nuevo Vino: Xumek Syrah -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/qapXxN2.jpeg" alt="Vino Xumek Syrah San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Xumek<span class="text-varietal"> syrah</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $10.100</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $60.600</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $14.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Xumek.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Valle de Zonda, San Juan (1000 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Composición del varietal:</span> 100% Syrah.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Cosecha manual, maceración prefermentativa en frío por 72 horas, fermentación en tanques de acero inoxidable sin crianza en madera.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Daniel Ekkert.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Color rojo rubí intenso con matices violáceos, aromas a frutos rojos maduros, ciruela negra y notas florales de violetas. En boca es un vino de gran volumen, con taninos suaves y elegantes, y un final persistente y fresco.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/xumek-syrah/w/6807860?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Xumek%20syrah%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=xumek-syrah" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección de Vinos Mendoza -->
+    <section id="mendoza-wines" class="mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold section-title text-main-color mb-6">SELECCIONADOS MENDOZA</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- Vino: Los Durmientes Cabernet -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/3YXDg9f.jpeg" alt="Vino Los Durmientes Cabernet San Juan mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Los Durmientes<span class="text-varietal"> cabernet</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $3.500</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $21.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $5.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Urqo.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Valle de Uco, Mendoza, Argentina.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Fermentación en tanques de acero con temperaturas controladas.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> 12 meses en barricas de roble francés.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Leonardo Pisano.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Rojo rubí con matices violáceos; aromas a pimiento y frutos rojos; en boca equilibrado, taninos firmes y final persistente.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/US/es/bodega-urqo-los-durmientes-cabernet-sauvignon/w/10032718" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Los%20Durmientes%20cabernet%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=los-durmientes-cabernet" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Abel Furlán Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/s4CR8wt.jpeg" alt="Vino Abel Furlán Malbec Mendoza mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Abel Furlán<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $5.900</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $35.400</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $7.500</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Familia Furlán.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> La Consulta, Valle de Uco, Mendoza (1100 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Uvas de viñedos con tradición vitivinícola. Cosecha manual en bines plásticos. Fermentación en vasijas de cemento con temperatura controlada y maceración corta.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> 6 meses de contacto con madera de roble.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Abel Furlán.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Intensidad media y color violáceo. Aromas a frutillas y cerezas, mezcladas con notas de confitura, vainilla y dulce de leche. Equilibrado y redondo en boca, entrada dulce y acidez punzante que le da frescura y expresión varietal.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/US/es/abel-furlan-malbec/w/2210271?srsltid=AfmBOooVE3n9gL6K2MfxsYg_lfboyEyBBSEvhcsAg5M04sJVCO-obbkH#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Abel%20Furl%C3%A1n%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=abel-furlan-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Vástago de Gea Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/wcq3VUa.png" alt="Vino Vástago de Gea Malbec Mendoza mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Vástago de Gea<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $6.400</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $38.400</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $8.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Staphyle.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Ugarteche, Luján de Cuyo, Mendoza (1110 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Cosecha 100% manual, despalillado, maceración pre-fermentativa durante 48 hs a bajas temperaturas. Fermentación con levaduras seleccionadas (12 días a 24°C), y fermentación maloláctica 100% natural.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> El 30% pasa por barricas de roble francés, logrando mayor estructura sin perder frescura. Equilibrio entre fruta y madera.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Ricardo Minuzzi y Fabricio Orlando.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Rojo intenso con destellos violeta. Su aroma es una explosión de complejidad, donde se destacan los frutos rojos como ciruelas, guindas y cerezas, con un toque sutil de vainilla. Untuoso y largo en boca, con un delicado equilibrio de taninos dulces.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/bodegas-staphyle-vastago-de-gea-malbec-lujan-de-cuyo/w/1663116#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22V%C3%A1stago%20de%20Gea%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=vastago-de-gea-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Le Mal du Bec Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/4ybdgsG.jpeg" alt="Vino Le Mal du Bec Malbec Mendoza mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Le Mal du Bec<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $6.600</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $39.600</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $8.200</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Le Mal du Bec.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Barrancas, Maipú, Mendoza (760 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Cosecha 100% manual, despalillado y maceración pre-fermentativa durante 48 hs a bajas temperaturas. Fermentación con levaduras seleccionadas durante 12 días a 24 °C y fermentación maloláctica 100% natural.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> 6 meses en barricas de roble francés de 2° uso.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Renaud Balaguer.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> De color rojo rubí intenso con reflejos violáceos. Concentración de fruta, entrada dulce y amable. Acidez media, equilibrada. Final agradable en boca.</p>
+                    </div>
+                </details>
+                <a href="https://copiacatalmayorista.netlify.app/#" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Le%20Mal%20du%20Bec%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=le-mal-du-bec-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Chac Chac Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/rMUhnzC.jpeg" alt="Vino Chac Chac Malbec Mendoza mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Chac Chac<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $7.800</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $46.800</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $9.500</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Viña Las Perdices.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Valle de Uco, Luján de Cuyo, Mendoza (1030 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Siembra de levaduras seleccionadas. Fermentación alcohólica (10-12 días con temperatura controlada 22-24 °C). Maceración post fermentación (7 días).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> 6 meses en roble francés y americano. Tostados suaves.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Juan Carlos Muñoz.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Rojo violáceo intenso. Gran concentración, aromas a frutos rojos, mermelada de ciruelas y frutillas. En boca predomina la presencia de frutos rojos, elegante, amable y muy complejo. Final largo y untuoso. Ideal para acompañar todo tipo de carnes rojas.</p>
+                    </div>
+                </details>
+                <a href="https://copiacatalmayorista.netlify.app/#" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Chac%20Chac%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=chac-chac-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Doña Paula Unique Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/De5dWLe.jpeg" alt="Vino Doña Paula Unique Malbec Mendoza mayorista" class="img-cover">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Doña Paula Unique<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $7.500</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $45.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $9.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Doña Paula.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Tupungato, Valle de Uco, Mendoza (1000 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Uvas orgánicas. Fermentación alcohólica con levaduras nativas. Añejado en tanques de acero. Sin paso por roble. No se aplican aditivos químicos de síntesis.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Marcos Fernández.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Violeta intenso. Aromas intensos de fruta roja y notas herbales (menta y hierbas silvestres), con fondo especiado. Cuerpo medio, taninos de textura fina y equilibrada acidez.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/dona-paula-unique-malbec/w/8143125?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Do%C3%B1a%20Paula%20Unique%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=dona-paula-unique-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Fin del Mundo Orgánico Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/SQqDrsy.jpeg" alt="Vino Fin del Mundo Orgánico Malbec Patagonia mayorista">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Fin del Mundo Orgánico<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $8.000</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $48.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $11.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Fin del Mundo.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Mendoza, Argentina.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Vinificación controlada; prácticas orgánicas certificadas.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> Sin paso por madera para preservar frescura frutal.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Fruta roja fresca, buen volumen, taninos amables y final equilibrado.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/US/es/bodega-del-fin-del-mundo-organic-vineyards-malbec/w/11331454" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Fin%20del%20Mundo%20Org%C3%A1nico%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=fin-del-mundo-organico-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Riglos Cabernet Franc -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/Ld58Wz6.jpeg" alt="Vino Riglos Cabernet Franc Mendoza mayorista" class="img-cover">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Riglos<span class="text-varietal"> cabernet franc</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $9.500</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $57.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $12.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Riglos.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Gualtallary, Valle de Uco, Mendoza (1350 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Cosecha manual en pequeñas cajas. Producción: 29.553 botellas.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> 6 meses en barricas de roble francés.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogos:</span> Pulqui Rodríguez Villa.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Colores rojos terracota y negros profundos con matices anaranjados. Aromas balsámicos de hierbas silvestres, frambuesa, frutilla y notas suaves de canela. Mineral en boca, acidez muy fina y taninos sabrosos pero no dominantes.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/bodega-riglos-quinto-cabernet-franc/w/7480304?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Riglos%20cabernet%20franc%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=riglos-cabernet-franc" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Nuevo Vino: Gaia Malbec 2021 -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/tRfsCQ9.png" alt="Gaia Malbec 2021">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Gaia<span class="text-varietal"> malbec 2021</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $16.000</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $96.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $19.500</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Domaine Bousquet.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Gualtallary, Valle de Uco, Tupungato, Mendoza, Argentina (1200-1450 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Composición del varietal:</span> 100% Malbec (Orgánico y Biodinámico).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Cosecha manual, maceración en frío por 72 horas, fermentación con levaduras indígenas a una temperatura máxima de 27°C durante 12 días. Maceración por 14 días.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> 8 a 10 meses en barricas de roble francés.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Equipo Enológico de Domaine Bousquet.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Rojo violeta intenso. Aromas a frutas rojas y negras (cerezas, moras, ciruelas), notas especiadas, toques de violetas y sutiles ahumados de la crianza. En boca es intenso, frutado, con taninos medios/jugosos, buena acidez refrescante, buen cuerpo y final persistente con recuerdo frutal.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/domaine-bousquet-gaia-malbec/w/10158437" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Gaia%20malbec%202021%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=gaia-malbec-2021" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: Petite Fleur Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/WSyNCsm.jpeg" alt="Petite Fleur Malbec">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">Petite Fleur<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $17.500</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $105.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $21.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Monteviejo.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Tunuyán, Valle de Uco, Mendoza (1100 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Cosecha manual en pequeñas cajas. Doble selección manual. Maceración en frío a 10-12 °C (5 días). Fermentación alcohólica a temperatura controlada con pigeage manual. Fermentación maloláctica en barricas.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> En barricas de roble francés durante 10 meses, luego reposo en botella a temperatura controlada durante 6 meses.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogos:</span> Marcelo Pelleriti &amp; Jose Mounier.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Rojo púrpura intenso. Aroma a frutos rojos y negros, especias. Frutado y complejo en boca, taninos redondos. Su final es persistente. Es un vino elegante y complejo.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/monteviejo-petite-fleur-malbec/w/1679537?ref=nav-search#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22Petite%20Fleur%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=petite-fleur-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: El Enemigo Malbec -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/h9SCkqi.jpeg" alt="El Enemigo Malbec">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">El Enemigo<span class="text-varietal"> malbec</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $18.500</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $111.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $22.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Aleanna.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Gualtallary, Tupungato, Mendoza (1470 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Composición:</span> 89% Malbec - 11% Cabernet Franc.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Uva cosechada de tres parcelas en cuatro momentos diferentes. Primeras uvas fermentaron con racimos completos, posteriores despalilladas y estrujadas. Todo el mosto fermentó con levaduras indígenas y 50% del raspón.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> En fudres de roble durante 15 meses.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogos:</span> Alejandro Vigil.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Rojo rubí de alta intensidad y destellos violáceos. Mucha madera en nariz, tarda en abrirse, luego fruta roja madura. En boca, ataque brutal, algo dulce y carnoso, muy buen equilibrio y acidez, taninos muy marcados.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/el-enemigo-malbec/w/1674523#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22El%20Enemigo%20malbec%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=el-enemigo-malbec" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+            <!-- Vino: El Enemigo Cabernet Franc -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <div class="image-container">
+                    <img src="./Catálogo Mayorista de Vinos _ San Juan y Mendoza _ Precios y Ofertas_files/6aVrFji.jpeg" alt="El Enemigo Cabernet Franc">
+                </div>
+                <h3 class="text-2xl font-bold text-main-color mb-2">El Enemigo<br><span class="text-varietal">cabernet franc</span></h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $18.500</p>
+                <p class="text-sm text-gray-600 mb-1">Precio por caja: $111.000</p>
+                <p class="text-sm text-gray-500 mb-1">Precio mínimo sugerido: $22.000</p>
+                <details>
+                    <summary>VER FICHA</summary>
+                    <div class="description-content">
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Bodega:</span> Aleanna.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Origen:</span> Gualtallary, Tupungato, Mendoza (1470 msnm).</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Composición:</span> 92% Cabernet Franc, 8% Malbec.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Elaboración:</span> Alejandro trajo viejos fudres alsacianos de 100 años (barriles) de Italia y los volvió a tostar y reensamblar en Mendoza. Vinificación: levadura salvaje, máxima temperatura 28 ºC (22 días), con 28 días de maceración. 5 diferentes tiempos de cosecha.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Crianza:</span> 16 meses en barricas de roble francés, 35% nuevas.</p>
+                        <p class="text-sm text-gray-700 mb-1"><span class="font-semibold">Enólogo:</span> Alejandro Vigil.</p>
+                        <p class="text-sm text-gray-700 mt-3"><span class="font-semibold">Notas de cata:</span> Aromas intensos y notas concentradas de cassis, grosellas maduras y especias dulces (pimienta negra). Paso por roble ofrece notas integradas de cedro y vainilla. Impacto fresco y excelente estructura en boca, recuerda a frutos rojos maduros con notas de eucalipto y pimienta negra. Excelente equilibrio.</p>
+                    </div>
+                </details>
+                <a href="https://www.vivino.com/ES/es/el-enemigo-malbec/w/1674523#all_reviews" target="_blank" class="text-blue-600 hover:underline text-xs mt-2">VER OPINIONES</a><a class="cta-consultar-stock inline-block px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm mt-2" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22El%20Enemigocabernet%20franc%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=el-enemigocabernet-franc" target="_blank" rel="noopener">Consultar stock</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección de Mixes y Cajas Combinadas -->
+    <section id="combined-boxes" class="mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold section-title text-main-color mb-6">CAJAS COMBINADAS</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- Combo Degustación San Juan -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <h3 class="text-2xl font-bold text-main-color mb-2">COMBO DEGUSTACIÓN SAN JUAN</h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $48.900</p>
+                <div class="description-content">
+                    <p class="text-sm text-gray-600 mb-1">1 Elcha, 1 Las Invernadas, 1 Elefante in the Room, 1 Somewhere Else, 1 Casimiro, 1 Xumek.</p>
+                </div>
+            <a class="cta-consultar-stock inline-block mt-2 px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22COMBO%20DEGUSTACI%C3%93N%20SAN%20JUAN%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=combo-degustacion-san-juan" target="_blank" rel="noopener">Consultar stock</a></div>
+
+            <!-- Combo Degustación Mendoza -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <h3 class="text-2xl font-bold text-main-color mb-2">COMBO DEGUSTACIÓN MENDOZA</h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $43.800</p>
+                <div class="description-content">
+                    <p class="text-sm text-gray-600 mb-1">1 Le Mal du Bec, 1 Abel Furlán, 1 Vástago de Gea, 1 Chac Chac, 1 Doña Paula Unique, 1 Riglos.</p>
+                </div>
+            <a class="cta-consultar-stock inline-block mt-2 px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22COMBO%20DEGUSTACI%C3%93N%20MENDOZA%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=combo-degustacion-mendoza" target="_blank" rel="noopener">Consultar stock</a></div>
+
+            <!-- Combo Degustación San Juan/Mendoza -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <h3 class="text-2xl font-bold text-main-color mb-2">COMBO DEGUSTACIÓN SAN JUAN/MENDOZA</h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Precio: $45.400</p>
+                <div class="description-content">
+                    <p class="text-sm text-gray-600 mb-1">1 Vástago de Gea, 1 Las Invernadas, 1 Abel Furlán, 1 Elefante, 1 Chac Chac, 1 Xumek.</p>
+                </div>
+            <a class="cta-consultar-stock inline-block mt-2 px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22COMBO%20DEGUSTACI%C3%93N%20SAN%20JUAN%2FMENDOZA%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=combo-degustacion-san-juanmendoza" target="_blank" rel="noopener">Consultar stock</a></div>
+
+            <!-- Combo Personalizado -->
+            <div class="wine-card p-6 rounded-lg shadow-md">
+                <h3 class="text-2xl font-bold text-main-color mb-2">COMBO PERSONALIZADO</h3>
+                <p class="text-lg font-bold text-gray-800 mb-1">Los 6 vinos que quieras, con un 5% off.</p>
+                <div class="description-content">
+                    <!-- Contenido vacío o placeholder para mantener la altura mínima -->
+                    <p class="text-sm text-gray-700 mb-1">&nbsp;</p>
+                </div>
+            <a class="cta-consultar-stock inline-block mt-2 px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm" href="https://wa.me/5491166313941?text=Hola%2C%20me%20interesa%20%22COMBO%20PERSONALIZADO%22.%20%C2%BFHay%20stock%3F%20Soy%20de%20%5BCiudad%5D%20y%20quiero%20%5B6%5D%20botellas.&amp;utm_source=site&amp;utm_medium=cta&amp;utm_campaign=consultar_stock&amp;utm_content=combo-personalizado" target="_blank" rel="noopener">Consultar stock</a></div>
+
+        </div>
+    </section>
+
+    <!-- Nueva Sección: Descuento por Volumen -->
+    <section id="volume-discount" class="mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold section-title text-main-color mb-6">DESCUENTOS</h2>
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+            <ul class="list-disc list-inside text-left mx-auto max-w-md text-gray-600">
+                <li class="mb-2"><strong>3 CAJAS o más:</strong> 5% de descuento adicional.</li>
+                <li class="mb-2"><strong>10 CAJAS o más:</strong> 10% de descuento adicional.</li>
+                <li class="mb-2"><strong>20 CAJAS o más:</strong> <span style="font-size: 0.9em;">¡consultanos!</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="text-center mt-8 py-4 border-t border-gray-300">
+        <p class="text-gray-600 mt-4 text-sm">© 2025 Tu Empresa de Vinos. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Botón de WhatsApp flotante (visible en todas las pantallas) -->
+    <a id="fab-whatsapp" aria-label="Escribinos por WhatsApp" href="https://wa.me/5491166313941" target="_blank" class="fixed bottom-4 right-4 z-50 p-2 rounded-full bg-green-500 text-white shadow-lg hover:bg-green-600">
+        <i class="fab fa-whatsapp text-xl"></i>
+    </a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Obtener todos los enlaces de navegación
+            const navLinks = document.querySelectorAll('.navbar-link');
+            const navbar = document.querySelector('.navbar');
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // Prevenir el comportamiento predeterminado del enlace (salto instantáneo)
+                    e.preventDefault();
+
+                    // Obtener el ID del objetivo desde el atributo href
+                    const targetId = this.getAttribute('href');
+
+                    // Si el objetivo es 'top', desplázate al inicio de la página
+                    if (targetId === '#top') {
+                        window.scrollTo({
+                            top: 0,
+                            behavior: 'smooth' // Desplazamiento suave
+                        });
+                    } else {
+                        // Obtener el elemento objetivo
+                        const targetElement = document.querySelector(targetId);
+
+                        if (targetElement) {
+                            // Calcular la posición a la que desplazarse, ajustando para la barra de navegación fija
+                            const offsetTop = targetElement.offsetTop;
+                            const navbarHeight = navbar.offsetHeight; // Altura de la barra de navegación dinámica
+
+                            window.scrollTo({
+                                top: offsetTop - navbarHeight - 20, // Resta la altura de la barra y un poco más de padding
+                                behavior: 'smooth' // Desplazamiento suave
+                            });
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+    <script>
+        (function() {
+            const findWhatsappNumber = () => '5491166313941';
+
+            const slugify = (text) => {
+                return (text || '')
+                    .toString()
+                    .toLowerCase()
+                    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+                    .replace(/[^a-z0-9\s-]/g, '')
+                    .trim()
+                    .replace(/\s+/g, '-');
+            };
+
+            const buildWhatsappLink = (productName) => {
+                const phone = findWhatsappNumber();
+                const message = `Hola, me interesa "${productName}". ¿Hay stock? Soy de [Ciudad] y quiero [6] botellas.`;
+                const text = encodeURIComponent(message);
+                const utm = `utm_source=site&utm_medium=cta&utm_campaign=consultar_stock&utm_content=${encodeURIComponent(slugify(productName))}`;
+                return `https://wa.me/${phone}?text=${text}&${utm}`;
+            };
+
+            // Deep link en móviles y mensaje con último vino visto para el FAB
+            const isMobile = () => /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+            const setLastViewedProduct = (name) => {
+                try { localStorage.setItem('lastViewedProduct', name); } catch (e) {}
+            };
+            const getLastViewedProduct = () => {
+                try { return localStorage.getItem('lastViewedProduct') || ''; } catch (e) { return ''; }
+            };
+
+            // Marcar último vino visto al entrar al viewport
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const titleEl = entry.target.querySelector('h3');
+                        const name = titleEl ? titleEl.textContent.replace(/\s+/g, ' ').trim() : '';
+                        if (name) setLastViewedProduct(name);
+                    }
+                });
+            }, { rootMargin: '0px 0px -50% 0px', threshold: 0.1 });
+
+            // Adjuntar a cada card
+            const cardsForIO = document.querySelectorAll('.wine-card');
+            cardsForIO.forEach((card) => io.observe(card));
+
+            // Configurar FAB: deep link y UTM propios
+            const fab = document.getElementById('fab-whatsapp');
+            if (fab) {
+                fab.addEventListener('click', (e) => {
+                    const phone = findWhatsappNumber();
+                    const msg = 'Hola! Quisiera consultar por vinos, precios y envíos. Soy de [Ciudad].';
+                    const text = encodeURIComponent(msg);
+                    const utm = `utm_source=site&utm_medium=fab&utm_campaign=whatsapp_fab`;
+                    const webUrl = `https://wa.me/${phone}?text=${text}&${utm}`;
+                    const appUrl = `whatsapp://send?phone=${phone}&text=${text}`;
+                    if (isMobile()) {
+                        // Intentar app primero; si falla, abrir webUrl
+                        try {
+                            window.location.href = appUrl;
+                            setTimeout(() => { window.open(webUrl, '_blank', 'noopener'); }, 400);
+                        } catch (err) {
+                            window.open(webUrl, '_blank', 'noopener');
+                        }
+                    } else {
+                        // Desktop: abrir webUrl en la misma acción del click
+                        fab.setAttribute('href', webUrl);
+                    }
+                }, { passive: true });
+            }
+
+            const trackClick = (productName) => {
+                try {
+                    const key = `ctaClicks:${productName}`;
+                    const current = Number(localStorage.getItem(key) || '0');
+                    localStorage.setItem(key, String(current + 1));
+                } catch (e) {
+                    // ignore
+                }
+                if (navigator.sendBeacon) {
+                    const payload = new Blob([JSON.stringify({ p: productName, ts: Date.now() })], { type: 'application/json' });
+                    // Placeholder beacon (no backend). Kept for future analytics endpoint.
+                    navigator.sendBeacon('https://example.invalid/beacon', payload);
+                }
+            };
+
+            // Reduce espacio entre precio unitario, precio por caja y precio mínimo sugerido
+            const normalize = (text) => (text || '')
+                .toString()
+                .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+                .toUpperCase();
+
+            const marginClasses = ['mt-0','mt-1','mt-2','mt-3','mt-4','mt-5','mt-6','mt-7','mt-8','mb-0','mb-1','mb-2','mb-3','mb-4','mb-5','mb-6','mb-7','mb-8'];
+
+            const adjustPriceSpacing = (card) => {
+                const paragraphs = Array.from(card.querySelectorAll('p'));
+                paragraphs.forEach(p => {
+                    const t = normalize(p.textContent);
+                    if (t.includes('PRECIO POR CAJA:') || t.includes('PRECIO MINIMO SUGERIDO:')) {
+                        p.classList.remove(...marginClasses);
+                        p.classList.add('text-sm', 'mb-1');
+                    }
+                    if (t.startsWith('PRECIO:')) {
+                        // Asegurar margen compacto bajo el precio unitario
+                        p.classList.remove(...marginClasses);
+                        p.classList.add('text-lg', 'mb-1');
+                    }
+                });
+            };
+
+            const cards = document.querySelectorAll('.wine-card');
+            cards.forEach((card) => {
+                adjustPriceSpacing(card);
+                if (card.querySelector('.cta-consultar-stock')) return;
+                const titleEl = card.querySelector('h3');
+                const productName = titleEl ? titleEl.textContent.replace(/\s+/g, ' ').trim() : 'Producto';
+                const cta = document.createElement('a');
+                cta.className = 'cta-consultar-stock inline-block mt-2 px-3 py-2 bg-green-600 text-white rounded hover:bg-green-700 text-sm';
+                cta.href = buildWhatsappLink(productName);
+                cta.target = '_blank';
+                cta.rel = 'noopener';
+                cta.textContent = 'Consultar stock';
+                cta.addEventListener('click', () => trackClick(productName));
+
+                // Prefer: insert right after the "VER OPINIONES" link
+                const links = Array.from(card.querySelectorAll('a'));
+                const reviewsLink = links.reverse().find(a => (a.textContent || '').trim().toUpperCase().includes('VER OPINIONES'));
+                if (reviewsLink) {
+                    // Normalize spacing: reduce gap above reviews and match gap to CTA
+                    const mtClasses = ['mt-0','mt-1','mt-2','mt-3','mt-4','mt-5','mt-6','mt-7','mt-8'];
+                    reviewsLink.classList.remove(...mtClasses);
+                    reviewsLink.classList.add('mt-2');
+                    cta.classList.remove(...mtClasses);
+                    cta.classList.add('mt-2');
+                    reviewsLink.insertAdjacentElement('afterend', cta);
+                    return;
+                }
+
+                // Fallback: after details, else at end
+                const details = card.querySelector('details');
+                if (details && details.parentNode === card) {
+                    details.insertAdjacentElement('afterend', cta);
+                } else {
+                    card.appendChild(cta);
+                }
+            });
+
+            // JSON-LD Product/Offer por vino (SEO)
+            const products = [];
+            document.querySelectorAll('.wine-card').forEach(card => {
+                const nameEl = card.querySelector('h3');
+                const imgEl = card.querySelector('img');
+                const priceEl = Array.from(card.querySelectorAll('p')).find(p => /Precio:\s*\$/i.test(p.textContent || ''));
+                if (!nameEl || !imgEl || !priceEl) return;
+                const name = nameEl.textContent.replace(/\s+/g, ' ').trim();
+                const image = imgEl.getAttribute('src');
+                const priceMatch = (priceEl.textContent || '').replace(/\./g,'').match(/\$(\d+)/);
+                const price = priceMatch ? priceMatch[1] : undefined;
+                const id = name.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+                const url = `${location.origin}${location.pathname}#${id}`;
+                if (!price) return;
+                products.push({ name, image, price, url });
+            });
+
+            const makeProductJsonLd = ({ name, image, price, url }) => ({
+                "@context": "https://schema.org",
+                "@type": "Product",
+                "name": name,
+                "image": image,
+                "brand": { "@type": "Brand", "name": "Vinos Distintos" },
+                "category": "Wine",
+                "url": url,
+                "offers": {
+                    "@type": "Offer",
+                    "price": price,
+                    "priceCurrency": "ARS",
+                    "availability": "https://schema.org/InStock"
+                }
+            });
+
+            if (products.length) {
+                const script = document.createElement('script');
+                script.type = 'application/ld+json';
+                script.textContent = JSON.stringify({
+                    "@context": "https://schema.org",
+                    "@type": "ItemList",
+                    "itemListElement": products.map((p, i) => ({
+                        "@type": "ListItem",
+                        "position": i + 1,
+                        "item": makeProductJsonLd(p)
+                    }))
+                });
+                document.head.appendChild(script);
+            }
+        })();
+    </script>
+
+
+</body></html>
